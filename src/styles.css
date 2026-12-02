@@ -1422,7 +1422,7 @@ blockquote em {
     display: block;
     padding-left: .62em;
     color: #F0C75E;
-    text-shadow: 0 0 22px rgba(240, 199, 94, .24);
+    text-shadow: 0 0 5px rgba(255, 224, 145, .95), 0 0 14px rgba(240, 199, 94, .9), 0 0 32px rgba(230, 184, 79, .72), 0 0 58px rgba(230, 184, 79, .48), 0 0 90px rgba(230, 184, 79, .28);
     font: 400 clamp(38px, 6vw, 68px)/1 "Playfair Display", Georgia, serif;
     letter-spacing: .62em;
     opacity: 0;
@@ -1430,7 +1430,8 @@ blockquote em {
     animation: aureleWordmarkReveal 1.35s cubic-bezier(.2, .7, .2, 1) .12s forwards;
 }
 .intro-curtain i {
-    color: #C99A32;
+    color: #E4B84F;
+    text-shadow: 0 0 8px rgba(230, 184, 79, .75), 0 0 22px rgba(230, 184, 79, .5), 0 0 38px rgba(230, 184, 79, .28);
     font: normal 8px "DM Sans", sans-serif;
     letter-spacing: .28em;
     opacity: 0;
