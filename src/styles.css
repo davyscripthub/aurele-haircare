@@ -1414,15 +1414,15 @@ blockquote em {
     gap: 15px;
     overflow: hidden;
     background: #080807;
-    color: #d2aa62;
+    color: #E6B84F;
     pointer-events: none;
     animation: aureleCurtainReveal 1.15s cubic-bezier(.77, 0, .18, 1) 1.95s forwards;
 }
 .intro-curtain span {
     display: block;
     padding-left: .62em;
-    color: #d6b36a;
-    text-shadow: 0 0 22px rgba(214, 179, 106, .13);
+    color: #F0C75E;
+    text-shadow: 0 0 22px rgba(240, 199, 94, .24);
     font: 400 clamp(38px, 6vw, 68px)/1 "Playfair Display", Georgia, serif;
     letter-spacing: .62em;
     opacity: 0;
@@ -1430,7 +1430,7 @@ blockquote em {
     animation: aureleWordmarkReveal 1.35s cubic-bezier(.2, .7, .2, 1) .12s forwards;
 }
 .intro-curtain i {
-    color: #b9914d;
+    color: #C99A32;
     font: normal 8px "DM Sans", sans-serif;
     letter-spacing: .28em;
     opacity: 0;
