@@ -51,6 +51,12 @@ function App() {
   const [aboutOpen, setAboutOpen] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
   const [searchQuery, setSearchQuery] = useState("");
+  const [introVisible, setIntroVisible] = useState(true);
+
+  useEffect(() => {
+    const timer = window.setTimeout(() => setIntroVisible(false), 2700);
+    return () => window.clearTimeout(timer);
+  }, []);
 
   useEffect(() => {
     if (!window.matchMedia("(pointer: fine)").matches) return;
@@ -134,6 +140,7 @@ function App() {
 
   return (
     <div className="site-shell">
+      {introVisible && <div className="intro-curtain" aria-hidden="true"><span>AURÈLE</span><i>THE ART OF BEAUTIFUL HAIR</i></div>}
       <div className="custom-cursor" aria-hidden="true" /><div className="custom-cursor-dot" aria-hidden="true" />
       <div className="announcement">A NEW STANDARD IN HAIRCARE <span>✦</span> DISCOVER THE AURÈLE RITUAL</div>
       <header className="header">
