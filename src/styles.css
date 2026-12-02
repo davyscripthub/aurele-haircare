@@ -1400,3 +1400,37 @@ blockquote em {
     .custom-cursor,
     .custom-cursor-dot { display: none }
 }
+
+
+/* Automatic luxury opening curtain */
+.intro-curtain {
+    position: fixed;
+    inset: 0;
+    z-index: 2000;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 13px;
+    background: #080807;
+    color: #c9a66b;
+    animation: aureleCurtainReveal 1.15s cubic-bezier(.77, 0, .18, 1) 1.35s forwards;
+    pointer-events: none;
+}
+.intro-curtain span {
+    font: 400 clamp(38px, 6vw, 68px)/1 "Playfair Display", Georgia, serif;
+    letter-spacing: .22em;
+    padding-left: .22em;
+}
+.intro-curtain i {
+    color: rgba(201,166,107,.62);
+    font: normal 8px "DM Sans", sans-serif;
+    letter-spacing: .28em;
+}
+@keyframes aureleCurtainReveal {
+    from { transform: translateY(0); }
+    to { transform: translateY(-100%); }
+}
+@media(prefers-reduced-motion:reduce) {
+    .intro-curtain { animation-duration: .01ms; animation-delay: 0s; }
+}
