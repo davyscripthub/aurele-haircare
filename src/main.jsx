@@ -54,7 +54,7 @@ function App() {
   const [introVisible, setIntroVisible] = useState(true);
 
   useEffect(() => {
-    const timer = window.setTimeout(() => setIntroVisible(false), 2700);
+    const timer = window.setTimeout(() => setIntroVisible(false), 3100);
     return () => window.clearTimeout(timer);
   }, []);
 
