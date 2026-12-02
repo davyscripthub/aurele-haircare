@@ -1421,8 +1421,12 @@ blockquote em {
 .intro-curtain span {
     display: block;
     padding-left: .62em;
-    color: #F0C75E;
-    text-shadow: 0 0 5px rgba(255, 224, 145, .95), 0 0 14px rgba(240, 199, 94, .9), 0 0 32px rgba(230, 184, 79, .72), 0 0 58px rgba(230, 184, 79, .48), 0 0 90px rgba(230, 184, 79, .28);
+    color: #D9A62E;
+    background: linear-gradient(180deg, #8A5A12 0%, #D5A43A 17%, #FFF0A6 34%, #E8BD55 48%, #A96F16 62%, #F7D978 78%, #9A681B 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 0 1px 1px rgba(255, 238, 173, .16);
     font: 400 clamp(38px, 6vw, 68px)/1 "Playfair Display", Georgia, serif;
     letter-spacing: .62em;
     opacity: 0;
@@ -1430,8 +1434,8 @@ blockquote em {
     animation: aureleWordmarkReveal 1.35s cubic-bezier(.2, .7, .2, 1) .12s forwards;
 }
 .intro-curtain i {
-    color: #E4B84F;
-    text-shadow: 0 0 8px rgba(230, 184, 79, .75), 0 0 22px rgba(230, 184, 79, .5), 0 0 38px rgba(230, 184, 79, .28);
+    color: #D6A63D;
+    text-shadow: 0 1px 0 rgba(255, 231, 157, .28);
     font: normal 8px "DM Sans", sans-serif;
     letter-spacing: .28em;
     opacity: 0;
