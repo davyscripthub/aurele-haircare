@@ -1402,7 +1402,7 @@ blockquote em {
 }
 
 
-/* Automatic luxury opening curtain */
+/* Automatic luxury opening curtain and refined wordmark reveal */
 .intro-curtain {
     position: fixed;
     inset: 0;
@@ -1411,21 +1411,48 @@ blockquote em {
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    gap: 13px;
+    gap: 15px;
+    overflow: hidden;
     background: #080807;
-    color: #c9a66b;
-    animation: aureleCurtainReveal 1.15s cubic-bezier(.77, 0, .18, 1) 1.35s forwards;
+    color: #d2aa62;
     pointer-events: none;
+    animation: aureleCurtainReveal 1.15s cubic-bezier(.77, 0, .18, 1) 1.95s forwards;
 }
 .intro-curtain span {
+    display: block;
+    padding-left: .62em;
+    color: #d6b36a;
+    text-shadow: 0 0 22px rgba(214, 179, 106, .13);
     font: 400 clamp(38px, 6vw, 68px)/1 "Playfair Display", Georgia, serif;
-    letter-spacing: .22em;
-    padding-left: .22em;
+    letter-spacing: .62em;
+    opacity: 0;
+    filter: blur(5px);
+    animation: aureleWordmarkReveal 1.35s cubic-bezier(.2, .7, .2, 1) .12s forwards;
 }
 .intro-curtain i {
-    color: rgba(201,166,107,.62);
+    color: #b9914d;
     font: normal 8px "DM Sans", sans-serif;
     letter-spacing: .28em;
+    opacity: 0;
+    animation: aureleTaglineReveal .75s ease .82s forwards;
+}
+@keyframes aureleWordmarkReveal {
+    0% {
+        opacity: 0;
+        letter-spacing: .62em;
+        filter: blur(5px);
+        transform: translateY(5px);
+    }
+    100% {
+        opacity: 1;
+        letter-spacing: .22em;
+        filter: blur(0);
+        transform: translateY(0);
+    }
+}
+@keyframes aureleTaglineReveal {
+    from { opacity: 0; transform: translateY(4px); }
+    to { opacity: 1; transform: translateY(0); }
 }
 @keyframes aureleCurtainReveal {
     from { transform: translateY(0); }
@@ -1433,4 +1460,13 @@ blockquote em {
 }
 @media(prefers-reduced-motion:reduce) {
     .intro-curtain { animation-duration: .01ms; animation-delay: 0s; }
+    .intro-curtain span,
+    .intro-curtain i {
+        animation-duration: .01ms;
+        animation-delay: 0s;
+        opacity: 1;
+        filter: none;
+        letter-spacing: .22em;
+        transform: none;
+    }
 }
